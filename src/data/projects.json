@@ -1,14 +1,14 @@
 [
   {
     "name": "CET_practice_questions",
-    "description": "CET-4和CET-6 英语刷题系统，这是一个基于 Python Flask 框架开发的英语四六级真题刷题系统。它能够自动从 PDF 格式的真题卷子中提取题目，并提供一个现代化的 Web 界面供用户进行练习、查看解析以及管理错题。",
+    "description": "英语四六级离线刷题工具，支持整卷练习、专项训练、听力播放和错题复习。",
     "fork": false,
     "archived": false,
     "url": "https://github.com/ShepiTT/CET_practice_questions",
-    "homepage": "",
+    "homepage": "https://lanjiangtao.cn/projects/cet/",
     "language": "Python",
-    "stars": 4,
-    "updated": "2026-11-07"
+    "stars": 6,
+    "updated": "2026-12-02"
   },
   {
     "name": "Voice-controlled-Q-A-system",
@@ -19,7 +19,7 @@
     "homepage": "",
     "language": "Python",
     "stars": 1,
-    "updated": "2025-12-31"
+    "updated": "2026-11-27"
   },
   {
     "name": "lxx-blog",
@@ -30,7 +30,18 @@
     "homepage": "https://shepitt.vercel.app",
     "language": "Astro",
     "stars": 0,
-    "updated": "2026-11-07"
+    "updated": "2026-12-03"
+  },
+  {
+    "name": "MeetingDesk",
+    "description": "听记 · Windows 本地会议实时字幕、录音转写、纪要与 MCP。下载单文件 EXE，首次使用时在应用内下载语音模型。",
+    "fork": false,
+    "archived": false,
+    "url": "https://github.com/ShepiTT/MeetingDesk",
+    "homepage": "",
+    "language": "C#",
+    "stars": 0,
+    "updated": "2026-12-01"
   },
   {
     "name": "work-cheer",
@@ -41,7 +52,73 @@
     "homepage": "https://github.com/ShepiTT/work-cheer/releases/latest",
     "language": "JavaScript",
     "stars": 0,
-    "updated": "2026-11-07"
+    "updated": "2026-11-30"
+  },
+  {
+    "name": "SRM-report-exporter",
+    "description": "Windows SRM report exporter with local site configuration",
+    "fork": false,
+    "archived": false,
+    "url": "https://github.com/ShepiTT/SRM-report-exporter",
+    "homepage": "",
+    "language": "Python",
+    "stars": 0,
+    "updated": "2026-11-30"
+  },
+  {
+    "name": "Document-Processing-Tool",
+    "description": "面向医疗器械注册申报的文档批量处理工具，支持 ZIP 解压、文件夹整理、Word 转 PDF、重命名与 PDF 合并。",
+    "fork": false,
+    "archived": false,
+    "url": "https://github.com/ShepiTT/Document-Processing-Tool",
+    "homepage": "",
+    "language": "Python",
+    "stars": 0,
+    "updated": "2026-11-27"
+  },
+  {
+    "name": "ai-recipe",
+    "description": "AI 智能菜谱：按人数/口味/场景生成 1-7 天菜单，也能反过来「冰箱有什么做什么」。含网页版与微信小程序。",
+    "fork": false,
+    "archived": false,
+    "url": "https://github.com/ShepiTT/ai-recipe",
+    "homepage": "",
+    "language": "JavaScript",
+    "stars": 0,
+    "updated": "2026-11-27"
+  },
+  {
+    "name": "multimodal-lab-assistant-agent",
+    "description": "面向本科教学实验室的多模态智能问答智能体：RAG知识库 + 语音/OCR多模态交互 + 安全代码沙箱",
+    "fork": false,
+    "archived": false,
+    "url": "https://github.com/ShepiTT/multimodal-lab-assistant-agent",
+    "homepage": "",
+    "language": "Python",
+    "stars": 0,
+    "updated": "2026-11-27"
+  },
+  {
+    "name": "KeyHeat3D",
+    "description": "Local Windows keyboard and mouse heatmap with 3D and 2D views",
+    "fork": false,
+    "archived": false,
+    "url": "https://github.com/ShepiTT/KeyHeat3D",
+    "homepage": "",
+    "language": "JavaScript",
+    "stars": 0,
+    "updated": "2026-11-27"
+  },
+  {
+    "name": "lxx",
+    "description": "这是一个基于树莓派4B和Python 3.7.3的中文语音识别程序，可以将你说的话转换为文字并进行知识库问答。",
+    "fork": false,
+    "archived": false,
+    "url": "https://github.com/ShepiTT/lxx",
+    "homepage": "",
+    "language": "Python",
+    "stars": 0,
+    "updated": "2026-11-27"
   },
   {
     "name": "ShepiTT",
@@ -66,28 +143,6 @@
     "updated": "2026-10-14"
   },
   {
-    "name": "multimodal-lab-assistant-agent",
-    "description": "面向本科教学实验室的多模态智能问答智能体：RAG知识库 + 语音/OCR多模态交互 + 安全代码沙箱",
-    "fork": false,
-    "archived": false,
-    "url": "https://github.com/ShepiTT/multimodal-lab-assistant-agent",
-    "homepage": "",
-    "language": "Python",
-    "stars": 0,
-    "updated": "2026-08-31"
-  },
-  {
-    "name": "ai-recipe",
-    "description": "AI 智能菜谱：按人数/口味/场景生成 1-7 天菜单，也能反过来「冰箱有什么做什么」。含网页版与微信小程序。",
-    "fork": false,
-    "archived": false,
-    "url": "https://github.com/ShepiTT/ai-recipe",
-    "homepage": "",
-    "language": "JavaScript",
-    "stars": 0,
-    "updated": "2026-08-29"
-  },
-  {
     "name": "data-formulator",
     "description": "Data Formulator 是一套交互式 AI 驱动的数据分析系统，可便捷实现数据接入、数据探索与数据可视化。",
     "fork": false,
@@ -97,27 +152,5 @@
     "language": "Python",
     "stars": 0,
     "updated": "2026-08-28"
-  },
-  {
-    "name": "Document-Processing-Tool",
-    "description": "面向医疗器械注册申报的文档批量处理工具，支持 ZIP 解压、文件夹整理、Word 转 PDF、重命名与 PDF 合并。",
-    "fork": false,
-    "archived": false,
-    "url": "https://github.com/ShepiTT/Document-Processing-Tool",
-    "homepage": "",
-    "language": "Python",
-    "stars": 0,
-    "updated": "2026-01-14"
-  },
-  {
-    "name": "lxx",
-    "description": "这是一个基于树莓派4B和Python 3.7.3的中文语音识别程序，可以将你说的话转换为文字并进行知识库问答。",
-    "fork": false,
-    "archived": false,
-    "url": "https://github.com/ShepiTT/lxx",
-    "homepage": "",
-    "language": "Python",
-    "stars": 0,
-    "updated": "2025-08-15"
   }
 ]
